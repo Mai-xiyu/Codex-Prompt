@@ -9,6 +9,14 @@ The goal is not to make a model sound more conversational. It is to bias the mod
 > **Recommended pairing:** Use it with the [Wide-Lens Engineering](https://github.com/Mai-xiyu/wide-lens-engineering) Skill when a task benefits from systematic decomposition, agent coordination, failure recovery, and repository-level delivery.
 
 
+## Prompt versions
+
+- [Current prompt in AGENTS.md](AGENTS.md)
+- [Current prompt in the Chinese README](README.md#当前新版提示词)
+- [Archived Chinese prompt](README.md#旧版提示词)
+
+The current version adds a reuse inventory before editing, a minimal implementation plan, and a PR handoff that explains the execution flow and verification results. Its security section covers evidence, impact, remediation, and regression checks. The English prompt below is retained as a historical English edition.
+
 ## Real-world project usage
 
 Codex-Prompt is not limited to Q&A or isolated prompt demos. It has been used as an engineering instruction layer for multiple public projects. [Wide-Lens Engineering](https://github.com/Mai-xiyu/wide-lens-engineering) was itself developed by an LLM operating under Codex-Prompt, and the prompt and Skill were then used together for more complex software-engineering work.
